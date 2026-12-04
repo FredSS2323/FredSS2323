@@ -1,7 +1,7 @@
 # 👋 E aí, tudo certo? Eu sou o Frederico.
 
 Atuo na área de TI com um olhar técnico e prático.
-Sou Bacharel em Tecnologia da informaçao, Engenheiro de Computação e Pós Graduaçao em Cibersegurança. Ao longo dos anos, desenvolvi a habilidade de pensar como engenheiro: entender o problema, projetar a solução, escolher a tecnologia certa e entregar com qualidade.
+Sou Bacharel em Tecnologia da informaçao, Engenheiro de Computação e Pós Graduado em Cibersegurança. Ao longo dos anos, desenvolvi a habilidade de pensar como engenheiro: entender o problema, projetar a solução, escolher a tecnologia certa e entregar com qualidade.
 Domino C#, SQL, lógica de programação, estrutura de dados e algoritmos, mas mais do que linguagens, domino a arte de resolver problemas de verdade.
 Estou me preparando para atuar como Engenheiro de Software, com visão de produto, estrutura de código, legibilidade e escalabilidade.
 
